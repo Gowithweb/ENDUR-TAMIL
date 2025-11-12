@@ -156,7 +156,7 @@ const whatsappRedirection = (data: FormData) => {
 const onSubmit = async (data: FormData) => {
   setSubmitText("Submitting...");
   try {
-    const response = await fetch("http://localhost:5000/register", {
+    const response = await fetch("https://endur-tamil-1d1n.vercel.app/register", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
